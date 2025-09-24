@@ -1,0 +1,530 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config config.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 128, 'NUM_STEPS': 64, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.8, 'CLIP_EPS': 0.2, 'ENT_COEF': 0.001, 'ENV_NAME': 'hopper', 'NETWORK_CONFIG': {'LR': 0.0025, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'ALG': 'PPO', 'CONFIG': 'config.py', 'NUM_SEEDS': 3}
+Saving all results to results/ppo_20250414_180608
+Running environment: hopper
+Results saved to results/ppo_20250414_180608/hopper/out.pkl
+Config saved to results/ppo_20250414_180608/hopper/config.json
+Config saved to results/ppo_20250414_180608/hopper/config.json
+Plot saved to results/ppo_20250414_180608/hopper/plot.png
+Mean Test return on hopper is 2094.87
+Max Test return on hopper is 2469.43
+Running environment: ant
+Results saved to results/ppo_20250414_180608/ant/out.pkl
+Config saved to results/ppo_20250414_180608/ant/config.json
+Config saved to results/ppo_20250414_180608/ant/config.json
+Plot saved to results/ppo_20250414_180608/ant/plot.png
+Mean Test return on ant is 4260.72
+Max Test return on ant is 6266.61
+Running environment: humanoid
+Results saved to results/ppo_20250414_180608/humanoid/out.pkl
+Config saved to results/ppo_20250414_180608/humanoid/config.json
+Config saved to results/ppo_20250414_180608/humanoid/config.json
+Plot saved to results/ppo_20250414_180608/humanoid/plot.png
+Mean Test return on humanoid is 4083.78
+Max Test return on humanoid is 5248.22
+Running environment: humanoidstandup
+Results saved to results/ppo_20250414_180608/humanoidstandup/out.pkl
+Config saved to results/ppo_20250414_180608/humanoidstandup/config.json
+Config saved to results/ppo_20250414_180608/humanoidstandup/config.json
+Plot saved to results/ppo_20250414_180608/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 32614.98
+Max Test return on humanoidstandup is 40396.59
+Running environment: halfcheetah
+Results saved to results/ppo_20250414_180608/halfcheetah/out.pkl
+Config saved to results/ppo_20250414_180608/halfcheetah/config.json
+Config saved to results/ppo_20250414_180608/halfcheetah/config.json
+Plot saved to results/ppo_20250414_180608/halfcheetah/plot.png
+Mean Test return on halfcheetah is 4480.06
+Max Test return on halfcheetah is 5092.47
+Running environment: fast
+Results saved to results/ppo_20250414_180608/fast/out.pkl
+Config saved to results/ppo_20250414_180608/fast/config.json
+Config saved to results/ppo_20250414_180608/fast/config.json
+Plot saved to results/ppo_20250414_180608/fast/plot.png
+Mean Test return on fast is 66202.20
+Max Test return on fast is 66867.05
+Running environment: inverted_pendulum
+Results saved to results/ppo_20250414_180608/inverted_pendulum/out.pkl
+Config saved to results/ppo_20250414_180608/inverted_pendulum/config.json
+Config saved to results/ppo_20250414_180608/inverted_pendulum/config.json
+Plot saved to results/ppo_20250414_180608/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 613.66
+Max Test return on inverted_pendulum is 1000.00
+Running environment: inverted_double_pendulum
+Results saved to results/ppo_20250414_180608/inverted_double_pendulum/out.pkl
+Config saved to results/ppo_20250414_180608/inverted_double_pendulum/config.json
+Config saved to results/ppo_20250414_180608/inverted_double_pendulum/config.json
+Plot saved to results/ppo_20250414_180608/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 8336.44
+Max Test return on inverted_double_pendulum is 9353.48
+Running environment: pusher
+Results saved to results/ppo_20250414_180608/pusher/out.pkl
+Config saved to results/ppo_20250414_180608/pusher/config.json
+Config saved to results/ppo_20250414_180608/pusher/config.json
+Plot saved to results/ppo_20250414_180608/pusher/plot.png
+Mean Test return on pusher is -2673.88
+Max Test return on pusher is 0.00
+Running environment: reacher
+Results saved to results/ppo_20250414_180608/reacher/out.pkl
+Config saved to results/ppo_20250414_180608/reacher/config.json
+Config saved to results/ppo_20250414_180608/reacher/config.json
+Plot saved to results/ppo_20250414_180608/reacher/plot.png
+Mean Test return on reacher is -1573.79
+Max Test return on reacher is 0.00
+Running environment: swimmer
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 319, in <module>
+    metrics = train_and_evaluate_seeds(config, env_name, rng, run_dir, run_timestamp, args.num_seeds)
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 257, in train_and_evaluate_seeds
+    outs = jax.jit(jax.vmap(make_train(config)))(rngs) # will be a pytree with num_seeds elements
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 28, in make_train
+    env, env_params = BraxGymnaxWrapper(config["ENV_NAME"]), None
+  File "/usr/project/xtmp/ds541/dpi/brax/wrappers.py", line 16, in __init__
+    env = envs.get_environment(env_name=env_name, backend=backend)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/__init__.py", line 63, in get_environment
+    return _envs[env_name](**kwargs)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/swimmer.py", line 125, in __init__
+    raise ValueError(f'Unsupported backend: {backend}.')
+ValueError: Unsupported backend: positional.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config config.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 128, 'NUM_STEPS': 64, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.8, 'CLIP_EPS': 0.2, 'VF_CLIP': 0.2, 'ENT_COEF': 0.001, 'ENV_NAME': 'hopper', 'NETWORK_CONFIG': {'LR': 0.0025, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'V_DIFF_THRESHOLD': 0.05, 'CONSECUTIVE_STABLE_ITERS': 0, 'MAX_PI_ITERS': 32, 'MIN_IS_RATIO': 0, 'ALG': 'SV_PPO', 'CONFIG': 'config.py', 'NUM_SEEDS': 3, 'SEED': 0}
+Saving all results to results/sv_ppo_20250414_214825
+Running environment: hopper
+Results saved to results/sv_ppo_20250414_214825/hopper/out.pkl
+Config saved to results/sv_ppo_20250414_214825/hopper/config.json
+Config saved to results/sv_ppo_20250414_214825/hopper/config.json
+Plot saved to results/sv_ppo_20250414_214825/hopper/plot.png
+Mean Test return on hopper is 2068.85
+Max Test return on hopper is 2417.23
+Avg. Num Policies on hopper is 6092.00
+Running environment: ant
+Results saved to results/sv_ppo_20250414_214825/ant/out.pkl
+Config saved to results/sv_ppo_20250414_214825/ant/config.json
+Config saved to results/sv_ppo_20250414_214825/ant/config.json
+Plot saved to results/sv_ppo_20250414_214825/ant/plot.png
+Mean Test return on ant is 4354.33
+Max Test return on ant is 6137.73
+Avg. Num Policies on ant is 6033.00
+Running environment: humanoid
+Results saved to results/sv_ppo_20250414_214825/humanoid/out.pkl
+Config saved to results/sv_ppo_20250414_214825/humanoid/config.json
+Config saved to results/sv_ppo_20250414_214825/humanoid/config.json
+Plot saved to results/sv_ppo_20250414_214825/humanoid/plot.png
+Mean Test return on humanoid is 4549.04
+Max Test return on humanoid is 5857.69
+Avg. Num Policies on humanoid is 6086.00
+Running environment: humanoidstandup
+Results saved to results/sv_ppo_20250414_214825/humanoidstandup/out.pkl
+Config saved to results/sv_ppo_20250414_214825/humanoidstandup/config.json
+Config saved to results/sv_ppo_20250414_214825/humanoidstandup/config.json
+Plot saved to results/sv_ppo_20250414_214825/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 30714.52
+Max Test return on humanoidstandup is 37090.80
+Avg. Num Policies on humanoidstandup is 5830.00
+Running environment: halfcheetah
+Results saved to results/sv_ppo_20250414_214825/halfcheetah/out.pkl
+Config saved to results/sv_ppo_20250414_214825/halfcheetah/config.json
+Config saved to results/sv_ppo_20250414_214825/halfcheetah/config.json
+Plot saved to results/sv_ppo_20250414_214825/halfcheetah/plot.png
+Mean Test return on halfcheetah is 4163.51
+Max Test return on halfcheetah is 4719.95
+Avg. Num Policies on halfcheetah is 5845.00
+Running environment: fast
+Results saved to results/sv_ppo_20250414_214825/fast/out.pkl
+Config saved to results/sv_ppo_20250414_214825/fast/config.json
+Config saved to results/sv_ppo_20250414_214825/fast/config.json
+Plot saved to results/sv_ppo_20250414_214825/fast/plot.png
+Mean Test return on fast is 49591.37
+Max Test return on fast is 66867.05
+Avg. Num Policies on fast is 5031.00
+Running environment: inverted_pendulum
+Results saved to results/sv_ppo_20250414_214825/inverted_pendulum/out.pkl
+Config saved to results/sv_ppo_20250414_214825/inverted_pendulum/config.json
+Config saved to results/sv_ppo_20250414_214825/inverted_pendulum/config.json
+Plot saved to results/sv_ppo_20250414_214825/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 381.42
+Max Test return on inverted_pendulum is 1000.00
+Avg. Num Policies on inverted_pendulum is 5919.00
+Running environment: inverted_double_pendulum
+Results saved to results/sv_ppo_20250414_214825/inverted_double_pendulum/out.pkl
+Config saved to results/sv_ppo_20250414_214825/inverted_double_pendulum/config.json
+Config saved to results/sv_ppo_20250414_214825/inverted_double_pendulum/config.json
+Plot saved to results/sv_ppo_20250414_214825/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 7098.31
+Max Test return on inverted_double_pendulum is 9354.54
+Avg. Num Policies on inverted_double_pendulum is 6067.00
+Running environment: pusher
+Results saved to results/sv_ppo_20250414_214825/pusher/out.pkl
+Config saved to results/sv_ppo_20250414_214825/pusher/config.json
+Config saved to results/sv_ppo_20250414_214825/pusher/config.json
+Plot saved to results/sv_ppo_20250414_214825/pusher/plot.png
+Mean Test return on pusher is -1427.53
+Max Test return on pusher is 0.00
+Avg. Num Policies on pusher is 5758.00
+Running environment: reacher
+Results saved to results/sv_ppo_20250414_214825/reacher/out.pkl
+Config saved to results/sv_ppo_20250414_214825/reacher/config.json
+Config saved to results/sv_ppo_20250414_214825/reacher/config.json
+Plot saved to results/sv_ppo_20250414_214825/reacher/plot.png
+Mean Test return on reacher is -854.22
+Max Test return on reacher is 0.00
+Avg. Num Policies on reacher is 5414.00
+Running environment: swimmer
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 465, in <module>
+    metrics = train_and_evaluate_seeds(config, env_name, rng, run_dir, run_timestamp, args.num_seeds)
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 402, in train_and_evaluate_seeds
+    outs = jax.jit(jax.vmap(make_train(config)))(rngs) # will be a pytree with num_seeds elements
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 135, in make_train
+    env, env_params = BraxGymnaxWrapper(config["ENV_NAME"]), None
+  File "/usr/project/xtmp/ds541/dpi/brax/wrappers.py", line 16, in __init__
+    env = envs.get_environment(env_name=env_name, backend=backend)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/__init__.py", line 63, in get_environment
+    return _envs[env_name](**kwargs)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/swimmer.py", line 125, in __init__
+    raise ValueError(f'Unsupported backend: {backend}.')
+ValueError: Unsupported backend: positional.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config purejaxrl.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 2048, 'NUM_STEPS': 10, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.95, 'CLIP_EPS': 0.2, 'ENT_COEF': 0.0, 'ENV_NAME': 'hopper', 'NETWORK_CONFIG': {'LR': 0.0003, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'ALG': 'PPO', 'CONFIG': 'purejaxrl.py', 'NUM_SEEDS': 3}
+Saving all results to results/ppo_20250415_013545
+Running environment: hopper
+Results saved to results/ppo_20250415_013545/hopper/out.pkl
+Config saved to results/ppo_20250415_013545/hopper/config.json
+Config saved to results/ppo_20250415_013545/hopper/config.json
+Plot saved to results/ppo_20250415_013545/hopper/plot.png
+Mean Test return on hopper is 1775.22
+Max Test return on hopper is 2332.73
+Running environment: ant
+Results saved to results/ppo_20250415_013545/ant/out.pkl
+Config saved to results/ppo_20250415_013545/ant/config.json
+Config saved to results/ppo_20250415_013545/ant/config.json
+Plot saved to results/ppo_20250415_013545/ant/plot.png
+Mean Test return on ant is 5580.62
+Max Test return on ant is 6752.67
+Running environment: humanoid
+Results saved to results/ppo_20250415_013545/humanoid/out.pkl
+Config saved to results/ppo_20250415_013545/humanoid/config.json
+Config saved to results/ppo_20250415_013545/humanoid/config.json
+Plot saved to results/ppo_20250415_013545/humanoid/plot.png
+Mean Test return on humanoid is 5352.62
+Max Test return on humanoid is 6531.49
+Running environment: humanoidstandup
+Results saved to results/ppo_20250415_013545/humanoidstandup/out.pkl
+Config saved to results/ppo_20250415_013545/humanoidstandup/config.json
+Config saved to results/ppo_20250415_013545/humanoidstandup/config.json
+Plot saved to results/ppo_20250415_013545/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 29649.38
+Max Test return on humanoidstandup is 32438.10
+Running environment: halfcheetah
+Results saved to results/ppo_20250415_013545/halfcheetah/out.pkl
+Config saved to results/ppo_20250415_013545/halfcheetah/config.json
+Config saved to results/ppo_20250415_013545/halfcheetah/config.json
+Plot saved to results/ppo_20250415_013545/halfcheetah/plot.png
+Mean Test return on halfcheetah is 4585.52
+Max Test return on halfcheetah is 5212.79
+Running environment: fast
+Results saved to results/ppo_20250415_013545/fast/out.pkl
+Config saved to results/ppo_20250415_013545/fast/config.json
+Config saved to results/ppo_20250415_013545/fast/config.json
+Plot saved to results/ppo_20250415_013545/fast/plot.png
+Mean Test return on fast is 57424.86
+Max Test return on fast is 66867.05
+Running environment: inverted_pendulum
+Results saved to results/ppo_20250415_013545/inverted_pendulum/out.pkl
+Config saved to results/ppo_20250415_013545/inverted_pendulum/config.json
+Config saved to results/ppo_20250415_013545/inverted_pendulum/config.json
+Plot saved to results/ppo_20250415_013545/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 889.07
+Max Test return on inverted_pendulum is 1000.00
+Running environment: inverted_double_pendulum
+Results saved to results/ppo_20250415_013545/inverted_double_pendulum/out.pkl
+Config saved to results/ppo_20250415_013545/inverted_double_pendulum/config.json
+Config saved to results/ppo_20250415_013545/inverted_double_pendulum/config.json
+Plot saved to results/ppo_20250415_013545/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 7968.69
+Max Test return on inverted_double_pendulum is 9352.72
+Running environment: pusher
+Results saved to results/ppo_20250415_013545/pusher/out.pkl
+Config saved to results/ppo_20250415_013545/pusher/config.json
+Config saved to results/ppo_20250415_013545/pusher/config.json
+Plot saved to results/ppo_20250415_013545/pusher/plot.png
+Mean Test return on pusher is -364.92
+Max Test return on pusher is 0.00
+Running environment: reacher
+Results saved to results/ppo_20250415_013545/reacher/out.pkl
+Config saved to results/ppo_20250415_013545/reacher/config.json
+Config saved to results/ppo_20250415_013545/reacher/config.json
+Plot saved to results/ppo_20250415_013545/reacher/plot.png
+Mean Test return on reacher is -100.72
+Max Test return on reacher is 0.00
+Running environment: swimmer
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 319, in <module>
+    metrics = train_and_evaluate_seeds(config, env_name, rng, run_dir, run_timestamp, args.num_seeds)
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 257, in train_and_evaluate_seeds
+    outs = jax.jit(jax.vmap(make_train(config)))(rngs) # will be a pytree with num_seeds elements
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 28, in make_train
+    env, env_params = BraxGymnaxWrapper(config["ENV_NAME"]), None
+  File "/usr/project/xtmp/ds541/dpi/brax/wrappers.py", line 16, in __init__
+    env = envs.get_environment(env_name=env_name, backend=backend)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/__init__.py", line 63, in get_environment
+    return _envs[env_name](**kwargs)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/swimmer.py", line 125, in __init__
+    raise ValueError(f'Unsupported backend: {backend}.')
+ValueError: Unsupported backend: positional.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config purejaxrl.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 2048, 'NUM_STEPS': 10, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.95, 'CLIP_EPS': 0.2, 'VF_CLIP': 0.2, 'ENT_COEF': 0.0, 'ENV_NAME': 'hopper', 'NETWORK_CONFIG': {'LR': 0.0003, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'V_DIFF_THRESHOLD': 0.05, 'CONSECUTIVE_STABLE_ITERS': 0, 'MAX_PI_ITERS': 32, 'MIN_IS_RATIO': 0, 'ALG': 'SV_PPO', 'CONFIG': 'purejaxrl.py', 'NUM_SEEDS': 3, 'SEED': 0}
+Saving all results to results/sv_ppo_20250415_023632
+Running environment: hopper
+Results saved to results/sv_ppo_20250415_023632/hopper/out.pkl
+Config saved to results/sv_ppo_20250415_023632/hopper/config.json
+Config saved to results/sv_ppo_20250415_023632/hopper/config.json
+Plot saved to results/sv_ppo_20250415_023632/hopper/plot.png
+Mean Test return on hopper is 1517.48
+Max Test return on hopper is 2055.12
+Avg. Num Policies on hopper is 2430.00
+Running environment: ant
+Results saved to results/sv_ppo_20250415_023632/ant/out.pkl
+Config saved to results/sv_ppo_20250415_023632/ant/config.json
+Config saved to results/sv_ppo_20250415_023632/ant/config.json
+Plot saved to results/sv_ppo_20250415_023632/ant/plot.png
+Mean Test return on ant is 5602.97
+Max Test return on ant is 6839.45
+Avg. Num Policies on ant is 2391.00
+Running environment: humanoid
+Results saved to results/sv_ppo_20250415_023632/humanoid/out.pkl
+Config saved to results/sv_ppo_20250415_023632/humanoid/config.json
+Config saved to results/sv_ppo_20250415_023632/humanoid/config.json
+Plot saved to results/sv_ppo_20250415_023632/humanoid/plot.png
+Mean Test return on humanoid is 5632.31
+Max Test return on humanoid is 6708.21
+Avg. Num Policies on humanoid is 2421.00
+Running environment: humanoidstandup
+Results saved to results/sv_ppo_20250415_023632/humanoidstandup/out.pkl
+Config saved to results/sv_ppo_20250415_023632/humanoidstandup/config.json
+Config saved to results/sv_ppo_20250415_023632/humanoidstandup/config.json
+Plot saved to results/sv_ppo_20250415_023632/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 28294.67
+Max Test return on humanoidstandup is 34168.53
+Avg. Num Policies on humanoidstandup is 2040.00
+Running environment: halfcheetah
+Results saved to results/sv_ppo_20250415_023632/halfcheetah/out.pkl
+Config saved to results/sv_ppo_20250415_023632/halfcheetah/config.json
+Config saved to results/sv_ppo_20250415_023632/halfcheetah/config.json
+Plot saved to results/sv_ppo_20250415_023632/halfcheetah/plot.png
+Mean Test return on halfcheetah is 4444.69
+Max Test return on halfcheetah is 5240.35
+Avg. Num Policies on halfcheetah is 2369.00
+Running environment: fast
+Results saved to results/sv_ppo_20250415_023632/fast/out.pkl
+Config saved to results/sv_ppo_20250415_023632/fast/config.json
+Config saved to results/sv_ppo_20250415_023632/fast/config.json
+Plot saved to results/sv_ppo_20250415_023632/fast/plot.png
+Mean Test return on fast is 54009.34
+Max Test return on fast is 66865.71
+Avg. Num Policies on fast is 1861.00
+Running environment: inverted_pendulum
+Results saved to results/sv_ppo_20250415_023632/inverted_pendulum/out.pkl
+Config saved to results/sv_ppo_20250415_023632/inverted_pendulum/config.json
+Config saved to results/sv_ppo_20250415_023632/inverted_pendulum/config.json
+Plot saved to results/sv_ppo_20250415_023632/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 894.50
+Max Test return on inverted_pendulum is 1000.00
+Avg. Num Policies on inverted_pendulum is 2411.00
+Running environment: inverted_double_pendulum
+Results saved to results/sv_ppo_20250415_023632/inverted_double_pendulum/out.pkl
+Config saved to results/sv_ppo_20250415_023632/inverted_double_pendulum/config.json
+Config saved to results/sv_ppo_20250415_023632/inverted_double_pendulum/config.json
+Plot saved to results/sv_ppo_20250415_023632/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 7791.36
+Max Test return on inverted_double_pendulum is 9332.57
+Avg. Num Policies on inverted_double_pendulum is 2430.00
+Running environment: pusher
+Results saved to results/sv_ppo_20250415_023632/pusher/out.pkl
+Config saved to results/sv_ppo_20250415_023632/pusher/config.json
+Config saved to results/sv_ppo_20250415_023632/pusher/config.json
+Plot saved to results/sv_ppo_20250415_023632/pusher/plot.png
+Mean Test return on pusher is -402.36
+Max Test return on pusher is 0.00
+Avg. Num Policies on pusher is 2223.00
+Running environment: reacher
+Results saved to results/sv_ppo_20250415_023632/reacher/out.pkl
+Config saved to results/sv_ppo_20250415_023632/reacher/config.json
+Config saved to results/sv_ppo_20250415_023632/reacher/config.json
+Plot saved to results/sv_ppo_20250415_023632/reacher/plot.png
+Mean Test return on reacher is -100.56
+Max Test return on reacher is 0.00
+Avg. Num Policies on reacher is 2266.00
+Running environment: swimmer
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 465, in <module>
+    metrics = train_and_evaluate_seeds(config, env_name, rng, run_dir, run_timestamp, args.num_seeds)
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 402, in train_and_evaluate_seeds
+    outs = jax.jit(jax.vmap(make_train(config)))(rngs) # will be a pytree with num_seeds elements
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 135, in make_train
+    env, env_params = BraxGymnaxWrapper(config["ENV_NAME"]), None
+  File "/usr/project/xtmp/ds541/dpi/brax/wrappers.py", line 16, in __init__
+    env = envs.get_environment(env_name=env_name, backend=backend)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/__init__.py", line 63, in get_environment
+    return _envs[env_name](**kwargs)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/swimmer.py", line 125, in __init__
+    raise ValueError(f'Unsupported backend: {backend}.')
+ValueError: Unsupported backend: positional.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config longer_batch.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 292, in <module>
+    raise FileNotFoundError(f"Config file {config_path} not found.")
+FileNotFoundError: Config file configs/ppo/longer_batch.py not found.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config longer_batch.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 438, in <module>
+    raise FileNotFoundError(f"Config file {config_path} not found.")
+FileNotFoundError: Config file configs/sv_ppo/longer_batch.py not found.
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config dpi.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 128, 'NUM_STEPS': 64, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.8, 'CLIP_EPS': 0.2, 'VF_CLIP': 0.2, 'ENT_COEF': 0.001, 'ENV_NAME': 'hopper', 'NETWORK_CONFIG': {'LR': 0.0025, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'V_DIFF_THRESHOLD': 0.05, 'CONSECUTIVE_STABLE_ITERS': 16, 'MAX_PI_ITERS': 256, 'MIN_IS_RATIO': 0, 'ALG': 'SV_PPO', 'CONFIG': 'dpi.py', 'NUM_SEEDS': 3, 'SEED': 0}
+Saving all results to results/sv_ppo_20250415_034026
+Running environment: hopper
+Results saved to results/sv_ppo_20250415_034026/hopper/out.pkl
+Config saved to results/sv_ppo_20250415_034026/hopper/config.json
+Config saved to results/sv_ppo_20250415_034026/hopper/config.json
+Plot saved to results/sv_ppo_20250415_034026/hopper/plot.png
+Mean Test return on hopper is 1408.11
+Max Test return on hopper is 2040.29
+Avg. Num Policies on hopper is 349.00
+Running environment: ant
+Results saved to results/sv_ppo_20250415_034026/ant/out.pkl
+Config saved to results/sv_ppo_20250415_034026/ant/config.json
+Config saved to results/sv_ppo_20250415_034026/ant/config.json
+Plot saved to results/sv_ppo_20250415_034026/ant/plot.png
+Mean Test return on ant is 3548.73
+Max Test return on ant is 6507.22
+Avg. Num Policies on ant is 357.00
+Running environment: humanoid
+Results saved to results/sv_ppo_20250415_034026/humanoid/out.pkl
+Config saved to results/sv_ppo_20250415_034026/humanoid/config.json
+Config saved to results/sv_ppo_20250415_034026/humanoid/config.json
+Plot saved to results/sv_ppo_20250415_034026/humanoid/plot.png
+Mean Test return on humanoid is 4525.16
+Max Test return on humanoid is 6226.26
+Avg. Num Policies on humanoid is 358.00
+Running environment: humanoidstandup
+Results saved to results/sv_ppo_20250415_034026/humanoidstandup/out.pkl
+Config saved to results/sv_ppo_20250415_034026/humanoidstandup/config.json
+Config saved to results/sv_ppo_20250415_034026/humanoidstandup/config.json
+Plot saved to results/sv_ppo_20250415_034026/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 26114.82
+Max Test return on humanoidstandup is 33645.67
+Avg. Num Policies on humanoidstandup is 335.00
+Running environment: halfcheetah
+Results saved to results/sv_ppo_20250415_034026/halfcheetah/out.pkl
+Config saved to results/sv_ppo_20250415_034026/halfcheetah/config.json
+Config saved to results/sv_ppo_20250415_034026/halfcheetah/config.json
+Plot saved to results/sv_ppo_20250415_034026/halfcheetah/plot.png
+Mean Test return on halfcheetah is 3561.26
+Max Test return on halfcheetah is 4196.42
+Avg. Num Policies on halfcheetah is 344.00
+Running environment: fast
+Results saved to results/sv_ppo_20250415_034026/fast/out.pkl
+Config saved to results/sv_ppo_20250415_034026/fast/config.json
+Config saved to results/sv_ppo_20250415_034026/fast/config.json
+Plot saved to results/sv_ppo_20250415_034026/fast/plot.png
+Mean Test return on fast is 54167.09
+Max Test return on fast is 66867.05
+Avg. Num Policies on fast is 109.00
+Running environment: inverted_pendulum
+Results saved to results/sv_ppo_20250415_034026/inverted_pendulum/out.pkl
+Config saved to results/sv_ppo_20250415_034026/inverted_pendulum/config.json
+Config saved to results/sv_ppo_20250415_034026/inverted_pendulum/config.json
+Plot saved to results/sv_ppo_20250415_034026/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 416.87
+Max Test return on inverted_pendulum is 852.27
+Avg. Num Policies on inverted_pendulum is 328.00
+Running environment: inverted_double_pendulum
+Results saved to results/sv_ppo_20250415_034026/inverted_double_pendulum/out.pkl
+Config saved to results/sv_ppo_20250415_034026/inverted_double_pendulum/config.json
+Config saved to results/sv_ppo_20250415_034026/inverted_double_pendulum/config.json
+Plot saved to results/sv_ppo_20250415_034026/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 2254.23
+Max Test return on inverted_double_pendulum is 9187.86
+Avg. Num Policies on inverted_double_pendulum is 340.00
+Running environment: pusher
+Results saved to results/sv_ppo_20250415_034026/pusher/out.pkl
+Config saved to results/sv_ppo_20250415_034026/pusher/config.json
+Config saved to results/sv_ppo_20250415_034026/pusher/config.json
+Plot saved to results/sv_ppo_20250415_034026/pusher/plot.png
+Mean Test return on pusher is -1407.26
+Max Test return on pusher is 0.00
+Avg. Num Policies on pusher is 347.00
+Running environment: reacher
+Results saved to results/sv_ppo_20250415_034026/reacher/out.pkl
+Config saved to results/sv_ppo_20250415_034026/reacher/config.json
+Config saved to results/sv_ppo_20250415_034026/reacher/config.json
+Plot saved to results/sv_ppo_20250415_034026/reacher/plot.png
+Mean Test return on reacher is -632.16
+Max Test return on reacher is 0.00
+Avg. Num Policies on reacher is 323.00
+Running environment: swimmer
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 465, in <module>
+    metrics = train_and_evaluate_seeds(config, env_name, rng, run_dir, run_timestamp, args.num_seeds)
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 402, in train_and_evaluate_seeds
+    outs = jax.jit(jax.vmap(make_train(config)))(rngs) # will be a pytree with num_seeds elements
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 135, in make_train
+    env, env_params = BraxGymnaxWrapper(config["ENV_NAME"]), None
+  File "/usr/project/xtmp/ds541/dpi/brax/wrappers.py", line 16, in __init__
+    env = envs.get_environment(env_name=env_name, backend=backend)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/__init__.py", line 63, in get_environment
+    return _envs[env_name](**kwargs)
+  File "/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/lib/python3.10/site-packages/brax/envs/swimmer.py", line 125, in __init__
+    raise ValueError(f'Unsupported backend: {backend}.')
+ValueError: Unsupported backend: positional.

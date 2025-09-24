@@ -1,0 +1,7 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config mb_no_flip.py.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/ppo.py", line 367, in <module>
+    raise FileNotFoundError(f"Config file {config_path} not found.")
+FileNotFoundError: Config file configs/ppo/mb_no_flip.py.py not found.
+Total runtime: 0h 0m 5s
+Job finished at: 2025-04-17 22:26:42

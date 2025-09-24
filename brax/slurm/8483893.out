@@ -1,0 +1,2 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config lower_lambda.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+slurmstepd: error: *** JOB 8483893 ON linux45 CANCELLED AT 2025-04-17T10:25:51 ***

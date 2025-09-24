@@ -1,0 +1,113 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python is_ppo.py --config same_as_before.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3 --run-suffix same_as_before
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 2048, 'NUM_STEPS': 10, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.95, 'CLIP_EPS': 0.2, 'VF_CLIP': 0.2, 'ENT_COEF': 0.001, 'ENV_NAME': 'hopper', 'STANDARDIZE_GAE': 'batch_no_flip', 'NETWORK_CONFIG': {'LR': 0.0003, 'LR_END': 1e-05, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'NORMALIZE_REW': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': False, 'V_DIFF_THRESHOLD': 0.1, 'KL_THRESHOLD': 0.25, 'CONSECUTIVE_STABLE_ITERS': 1, 'MAX_PI_ITERS': 32, 'MIN_IS_RATIO': 0, 'ALG': 'SV_PPO', 'CONFIG': 'same_as_before.py', 'NUM_SEEDS': 3, 'SEED': 0}
+Saving all results to results/is_ppo/same_as_before
+Running environment: hopper
+Results saved to results/is_ppo/same_as_before/hopper/out.pkl
+Config saved to results/is_ppo/same_as_before/hopper/config.json
+Config saved to results/is_ppo/same_as_before/hopper/config.json
+Plot saved to results/is_ppo/same_as_before/hopper/plot.png
+Mean Test return on hopper is 1421.94
+Max Test return on hopper is 2041.48
+Avg. Num Policies on hopper is 2435.00
+Running environment: ant
+Results saved to results/is_ppo/same_as_before/ant/out.pkl
+Config saved to results/is_ppo/same_as_before/ant/config.json
+Config saved to results/is_ppo/same_as_before/ant/config.json
+Plot saved to results/is_ppo/same_as_before/ant/plot.png
+Mean Test return on ant is 5269.51
+Max Test return on ant is 6390.30
+Avg. Num Policies on ant is 2436.00
+Running environment: humanoid
+Results saved to results/is_ppo/same_as_before/humanoid/out.pkl
+Config saved to results/is_ppo/same_as_before/humanoid/config.json
+Config saved to results/is_ppo/same_as_before/humanoid/config.json
+Plot saved to results/is_ppo/same_as_before/humanoid/plot.png
+Mean Test return on humanoid is 6862.02
+Max Test return on humanoid is 8595.05
+Avg. Num Policies on humanoid is 2434.00
+Running environment: humanoidstandup
+Results saved to results/is_ppo/same_as_before/humanoidstandup/out.pkl
+Config saved to results/is_ppo/same_as_before/humanoidstandup/config.json
+Config saved to results/is_ppo/same_as_before/humanoidstandup/config.json
+Plot saved to results/is_ppo/same_as_before/humanoidstandup/plot.png
+Mean Test return on humanoidstandup is 27188.46
+Max Test return on humanoidstandup is 30361.16
+Avg. Num Policies on humanoidstandup is 2114.00
+Running environment: halfcheetah
+Results saved to results/is_ppo/same_as_before/halfcheetah/out.pkl
+Config saved to results/is_ppo/same_as_before/halfcheetah/config.json
+Config saved to results/is_ppo/same_as_before/halfcheetah/config.json
+Plot saved to results/is_ppo/same_as_before/halfcheetah/plot.png
+Mean Test return on halfcheetah is 4620.31
+Max Test return on halfcheetah is 5376.63
+Avg. Num Policies on halfcheetah is 2389.00
+Running environment: fast
+Results saved to results/is_ppo/same_as_before/fast/out.pkl
+Config saved to results/is_ppo/same_as_before/fast/config.json
+Config saved to results/is_ppo/same_as_before/fast/config.json
+Plot saved to results/is_ppo/same_as_before/fast/plot.png
+Mean Test return on fast is 57476.07
+Max Test return on fast is 66866.93
+Avg. Num Policies on fast is 2188.00
+Running environment: inverted_pendulum
+Results saved to results/is_ppo/same_as_before/inverted_pendulum/out.pkl
+Config saved to results/is_ppo/same_as_before/inverted_pendulum/config.json
+Config saved to results/is_ppo/same_as_before/inverted_pendulum/config.json
+Plot saved to results/is_ppo/same_as_before/inverted_pendulum/plot.png
+Mean Test return on inverted_pendulum is 562.44
+Max Test return on inverted_pendulum is 1000.00
+Avg. Num Policies on inverted_pendulum is 2148.00
+Running environment: inverted_double_pendulum
+Results saved to results/is_ppo/same_as_before/inverted_double_pendulum/out.pkl
+Config saved to results/is_ppo/same_as_before/inverted_double_pendulum/config.json
+Config saved to results/is_ppo/same_as_before/inverted_double_pendulum/config.json
+Plot saved to results/is_ppo/same_as_before/inverted_double_pendulum/plot.png
+Mean Test return on inverted_double_pendulum is 7701.27
+Max Test return on inverted_double_pendulum is 9336.29
+Avg. Num Policies on inverted_double_pendulum is 2436.00
+Running environment: pusher
+Results saved to results/is_ppo/same_as_before/pusher/out.pkl
+Config saved to results/is_ppo/same_as_before/pusher/config.json
+Config saved to results/is_ppo/same_as_before/pusher/config.json
+Plot saved to results/is_ppo/same_as_before/pusher/plot.png
+Mean Test return on pusher is -396.62
+Max Test return on pusher is 0.00
+Avg. Num Policies on pusher is 2350.00
+Running environment: reacher
+Results saved to results/is_ppo/same_as_before/reacher/out.pkl
+Config saved to results/is_ppo/same_as_before/reacher/config.json
+Config saved to results/is_ppo/same_as_before/reacher/config.json
+Plot saved to results/is_ppo/same_as_before/reacher/plot.png
+Mean Test return on reacher is -102.53
+Max Test return on reacher is 0.00
+Avg. Num Policies on reacher is 2277.00
+Running environment: swimmer
+Results saved to results/is_ppo/same_as_before/swimmer/out.pkl
+Config saved to results/is_ppo/same_as_before/swimmer/config.json
+Config saved to results/is_ppo/same_as_before/swimmer/config.json
+Plot saved to results/is_ppo/same_as_before/swimmer/plot.png
+Mean Test return on swimmer is 23.59
+Max Test return on swimmer is 34.35
+Avg. Num Policies on swimmer is 2289.00
+Running environment: walker2d
+Results saved to results/is_ppo/same_as_before/walker2d/out.pkl
+Config saved to results/is_ppo/same_as_before/walker2d/config.json
+Config saved to results/is_ppo/same_as_before/walker2d/config.json
+Plot saved to results/is_ppo/same_as_before/walker2d/plot.png
+Mean Test return on walker2d is 1254.63
+Max Test return on walker2d is 2206.85
+Avg. Num Policies on walker2d is 2434.00
+Total runtime: 3h 29m 50s
+Job finished at: 2025-08-18 15:55:32

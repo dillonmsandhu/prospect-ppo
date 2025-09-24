@@ -1,0 +1,14 @@
+wandb_version: 1
+
+CLIP_EPS:
+  value: 0.2
+CONSECUTIVE_STABLE_ITERS:
+  value: 4
+NORMALIZE_REW:
+  value: false
+STANDARDIZE_GAE:
+  value: false
+VF_CLIP:
+  value: 1
+V_DIFF_THRESHOLD:
+  value: 0.05

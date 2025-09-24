@@ -1,0 +1,2 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python ppo.py --config both_no_flip.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+slurmstepd: error: *** JOB 8610380 ON compsci-cluster-fitz-02 CANCELLED AT 2025-04-17T22:25:21 ***

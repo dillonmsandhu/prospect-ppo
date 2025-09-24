@@ -1,0 +1,2 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config spectrum1.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher walker2d --num-seeds 3
+slurmstepd: error: *** JOB 8482198 ON compsci-cluster-fitz-24 CANCELLED AT 2025-04-16T07:55:38 ***

@@ -1,0 +1,2 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config config.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher walker2d --num-seeds 3
+slurmstepd: error: *** JOB 8479925 ON linux45 CANCELLED AT 2025-04-15T09:30:47 ***

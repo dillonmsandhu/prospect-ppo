@@ -1,0 +1,5 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config larger_batch.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+Traceback (most recent call last):
+  File "/usr/project/xtmp/ds541/dpi/brax/sv_ppo.py", line 438, in <module>
+    raise FileNotFoundError(f"Config file {config_path} not found.")
+FileNotFoundError: Config file configs/sv_ppo/larger_batch.py not found.

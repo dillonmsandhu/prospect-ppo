@@ -1,0 +1,64 @@
+wandb: Using wandb-core as the SDK backend.  Please refer to https://wandb.me/wandb-core for more information.
+wandb: Agent Starting Run: hvfx4pl2 with config:
+wandb: 	CLIP_EPS: 0.2
+wandb: 	CONSECUTIVE_STABLE_ITERS: 1
+wandb: 	NORMALIZE_REW: True
+wandb: 	STANDARDIZE_GAE: False
+wandb: 	VF_CLIP: 0.1
+wandb: 	V_DIFF_THRESHOLD: 0.5
+wandb: Currently logged in as: dillon-sandhu (parr_lab). Use `wandb login --relogin` to force relogin
+wandb: WARNING Ignored wandb.init() arg project when running a sweep.
+wandb: Tracking run with wandb version 0.18.7
+wandb: Run data is saved locally in /usr/project/xtmp/ds541/dpi/brax/wandb/run-20250415_113305-hvfx4pl2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run whole-sweep-1
+wandb: ⭐️ View project at https://wandb.ai/parr_lab/SV_PPO_hyperparam_tuning
+wandb: 🧹 View sweep at https://wandb.ai/parr_lab/SV_PPO_hyperparam_tuning/sweeps/zmhrsrz6
+wandb: 🚀 View run at https://wandb.ai/parr_lab/SV_PPO_hyperparam_tuning/runs/hvfx4pl2
+F0415 11:34:09.465669 1250130 reduction.cc:153] Check failed: LayoutUtil::IsMonotonicWithDim0Major( hero.instruction().operand(i)->shape().layout()) reduction-layout-normalizer must run before code generation
+*** Check failure stack trace: ***
+    @     0x7f11b35d32f4  absl::lts_20230802::log_internal::LogMessage::SendToLog()
+    @     0x7f11b35d31f4  absl::lts_20230802::log_internal::LogMessage::Flush()
+    @     0x7f11b35d3699  absl::lts_20230802::log_internal::LogMessageFatal::~LogMessageFatal()
+    @     0x7f11af2c6c2e  xla::gpu::(anonymous namespace)::ReductionEmitter::ReductionEmitter()
+    @     0x7f11af2c5df7  xla::gpu::ReductionFusion::EmitInitializers()
+    @     0x7f11af32ceba  xla::gpu::KernelFusionEmitterBase::Emit()
+    @     0x7f11abe6fbb4  xla::gpu::IrEmitterUnnested::EmitFusion()
+    @     0x7f11abe7a85e  xla::gpu::IrEmitterUnnested::EmitHloInstruction()
+    @     0x7f11abe5d14e  xla::gpu::IrEmitterUnnested::EmitHloComputation()
+    @     0x7f11abe60884  xla::gpu::IrEmitterUnnested::EmitCommandBufferThunk()
+    @     0x7f11abe7a884  xla::gpu::IrEmitterUnnested::EmitHloInstruction()
+    @     0x7f11abe5d14e  xla::gpu::IrEmitterUnnested::EmitHloComputation()
+    @     0x7f11abe72183  xla::gpu::IrEmitterUnnested::BuildWhileThunk()
+    @     0x7f11abe71de6  xla::gpu::IrEmitterUnnested::EmitWhile()
+    @     0x7f11abe7a9fd  xla::gpu::IrEmitterUnnested::EmitHloInstruction()
+    @     0x7f11abe5d14e  xla::gpu::IrEmitterUnnested::EmitHloComputation()
+    @     0x7f11abe72183  xla::gpu::IrEmitterUnnested::BuildWhileThunk()
+    @     0x7f11abe71de6  xla::gpu::IrEmitterUnnested::EmitWhile()
+    @     0x7f11abe7a9fd  xla::gpu::IrEmitterUnnested::EmitHloInstruction()
+    @     0x7f11abe5d14e  xla::gpu::IrEmitterUnnested::EmitHloComputation()
+    @     0x7f11abe72183  xla::gpu::IrEmitterUnnested::BuildWhileThunk()
+    @     0x7f11abe71de6  xla::gpu::IrEmitterUnnested::EmitWhile()
+    @     0x7f11abe7a9fd  xla::gpu::IrEmitterUnnested::EmitHloInstruction()
+    @     0x7f11abe5d14e  xla::gpu::IrEmitterUnnested::EmitHloComputation()
+    @     0x7f11abc2a51a  xla::gpu::CompileModuleToLlvmIr()
+    @     0x7f11abc0ca80  xla::gpu::GpuCompiler::CompileToBackendResult()
+    @     0x7f11abc0f832  xla::gpu::GpuCompiler::RunBackend()
+    @     0x7f11abbdac22  xla::Service::BuildExecutable()
+    @     0x7f11abba1b97  xla::LocalService::CompileExecutables()
+    @     0x7f11abb95964  xla::LocalClient::Compile()
+    @     0x7f11abb3a0fb  xla::PjRtStreamExecutorClient::CompileInternal()
+    @     0x7f11abb3b1ae  xla::PjRtStreamExecutorClient::Compile()
+    @     0x7f11aba920ea  std::__detail::__variant::__gen_vtable_impl<>::__visit_invoke()
+    @     0x7f11aba82004  pjrt::PJRT_Client_Compile()
+    @     0x7f11f39d1c1d  xla::InitializeArgsAndCompile()
+    @     0x7f11f39d20df  xla::PjRtCApiClient::Compile()
+    @     0x7f11f96a5c6c  xla::ifrt::PjRtLoadedExecutable::Create()
+    @     0x7f11f96a10a1  xla::ifrt::PjRtCompiler::Compile()
+    @     0x7f11f8e3c68e  xla::PyClient::CompileIfrtProgram()
+    @     0x7f11f8e3d53e  xla::PyClient::Compile()
+    @     0x7f11f8e455ef  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7f11f967f501  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7f1203386458  nanobind::detail::nb_bound_method_vectorcall()
+    @     0x7f1203ffb905  _PyEval_EvalFrameDefault
+/var/lib/slurm/slurmd/job8480002/slurm_script: line 10: 1250109 Aborted                 (core dumped) /home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --tune --config purejaxrl.py --envs $ENV

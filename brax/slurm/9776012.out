@@ -1,0 +1,2 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python is_ppo.py --config same_as_before_4_most.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3 --run-suffix at_most_4
+slurmstepd: error: *** JOB 9776012 ON compsci-cluster-fitz-23 CANCELLED AT 2025-08-19T09:42:20 ***

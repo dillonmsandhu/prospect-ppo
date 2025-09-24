@@ -1,0 +1,41 @@
+/home/users/ds541/.pyenv/versions/3.10.15/envs/gymnax/bin/python sv_ppo.py --config spectrum9_batch_no_flip.py --envs hopper ant humanoid humanoidstandup halfcheetah fast inverted_pendulum inverted_double_pendulum pusher reacher swimmer walker2d --num-seeds 3
+Loaded configuration: {'TOTAL_TIMESTEPS': 50000000.0, 'NUM_ENVS': 2048, 'NUM_STEPS': 10, 'GAMMA': 0.99, 'GAE_LAMBDA': 0.95, 'CLIP_EPS': 0.2, 'VF_CLIP': 0.2, 'ENT_COEF': 0.001, 'ENV_NAME': 'hopper', 'STANDARDIZE_GAE': 'batch_no_flip', 'NETWORK_CONFIG': {'LR': 0.0003, 'LR_END': 1e-05, 'NUM_EPOCHS': 4, 'MINIBATCH_SIZE': 1024, 'ACTIVATION': 'tanh', 'MAX_GRAD_NORM': 1.0, 'VF_COEF': 0.5, 'NORMALIZE_ENV': True, 'NORMALIZE_REW': True, 'LR_SCHEDULE': 'linear'}, 'DEBUG': True, 'V_DIFF_THRESHOLD': 0.1, 'CONSECUTIVE_STABLE_ITERS': 0, 'MAX_PI_ITERS': 32, 'MIN_IS_RATIO': 0, 'ALG': 'SV_PPO', 'CONFIG': 'spectrum9_batch_no_flip.py', 'NUM_SEEDS': 3, 'SEED': 0}
+Saving all results to results/sv_ppo_20250417_102121
+Running environment: hopper
+name 'a' is not defined
+Continuing to next environment.
+Running environment: ant
+name 'a' is not defined
+Continuing to next environment.
+Running environment: humanoid
+name 'a' is not defined
+Continuing to next environment.
+Running environment: humanoidstandup
+name 'a' is not defined
+Continuing to next environment.
+Running environment: halfcheetah
+name 'a' is not defined
+Continuing to next environment.
+Running environment: fast
+name 'a' is not defined
+Continuing to next environment.
+Running environment: inverted_pendulum
+name 'a' is not defined
+Continuing to next environment.
+Running environment: inverted_double_pendulum
+name 'a' is not defined
+Continuing to next environment.
+Running environment: pusher
+name 'a' is not defined
+Continuing to next environment.
+Running environment: reacher
+name 'a' is not defined
+Continuing to next environment.
+Running environment: swimmer
+name 'a' is not defined
+Continuing to next environment.
+Running environment: walker2d
+name 'a' is not defined
+Continuing to next environment.
+Total runtime: 0h 2m 54s
+Job finished at: 2025-04-17 10:24:08
